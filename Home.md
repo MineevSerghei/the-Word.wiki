@@ -1,0 +1,1 @@
+Welcome to the the-Word wiki! The Word is a Bible reading app, a personal project heavily inspired by esv.org.
