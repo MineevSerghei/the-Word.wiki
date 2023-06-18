@@ -1,1 +1,1 @@
-<img width="1207" alt="Screen Shot 2023-05-16 at 9 57 59 PM" src="https://github.com/MineevSerghei/the-Word-new/assets/117880097/66e62d26-16f6-400a-9cfe-9d735f60000c">
+<img width="1047" alt="Screen Shot 2023-06-17 at 11 40 12 PM" src="https://github.com/MineevSerghei/the-Word/assets/117880097/2ab44832-7fcb-4085-8ba7-0433fdb82fb8">
